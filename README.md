@@ -11,3 +11,4 @@ Collecting information about cryptographic protocols and their post quantum supp
 | DKIM | Not supported | to be filled ... |
 | Webauthn | Not supported | to be filled... |
 | Wireguard | Not supported | Status: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html (PSK is postquantum-secure by design) |
+| DNSSEC | Not supported | But people are [working on it](https://wiki.ietf.org/en/group/pq-dnssec). |
