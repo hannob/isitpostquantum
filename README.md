@@ -12,3 +12,4 @@ Collecting information about cryptographic protocols and their post quantum supp
 | WebAuthn | Supported with caveats |  Protocol itself is agile; RPs can begin supporting, authenticator ecosystem is catching up quickly. ([social media thread](https://fosstodon.org/@iinuwa/117723272181477873)) |
 | Wireguard | Not supported | Status: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html (PSK is postquantum-secure by design) |
 | DNSSEC | Not supported | But people are [working on it](https://wiki.ietf.org/en/group/pq-dnssec). |
+| OpenVPN | Supported | Relies on TLS for public key crypto, hybrid key exchange and ML-DSA certs are supported in current versions: https://community.openvpn.net/PQCryptoOpenVPN |
