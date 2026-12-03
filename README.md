@@ -9,5 +9,5 @@ Collecting information about cryptographic protocols and their post quantum supp
 | SSH key exchange | Supported | Hybrid key exchanges (e.g., `mlkem768x25519-sha256`) supported by modern OpenSSH (server/client), [RFC 10042](https://www.rfc-editor.org/info/rfc10042/) |
 | SSH Host/Auth keys | Supported | Hybrid key type `ssh-mldsa44-ed25519` and signature algorithm supported by [OpenSSH 10.6](https://www.openssh.org/txt/release-10.6), [IETF draft](https://datatracker.ietf.org/doc/html/draft-miller-sshm-mldsa44-ed25519-composite-sigs-00) |
 | DKIM | Not supported | to be filled ... |
-| Webauthn | Not supported | to be filled... |
+| WebAuthn | Supported with caveats |  Protocol itself is agile; RPs can begin supporting, authenticator ecosystem is catching up quickly. ([social media thread](https://fosstodon.org/@iinuwa/117723272181477873)) |
 | Wireguard | Not supported | Status: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html (PSK is postquantum-secure by design) |
